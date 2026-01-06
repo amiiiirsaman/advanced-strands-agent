@@ -1,0 +1,23 @@
+### Summary
+
+**Sam Mahdavian** is a prominent figure in the fields of Data Science, Artificial Intelligence, and Smart Mobility. Here are the key points about him:
+
+- **Professional Roles:**
+  - Director of Data Science & AI at AArete.
+  - Advisor at WWRH.
+  - Founder & CEO of S+M.ai.
+  - CEO and co-founder of SplusM LLC, a tech startup based in Orlando.
+
+- **Education:**
+  - B.Sc. degree in Civil Engineering from Amir Kabir University (Polytechnic of Tehran).
+  - Ph.D. (specific field not mentioned in the sources).
+
+- **Additional Credentials:**
+  - PMP (Project Management Professional)
+  - PBA (Portfolio Management Professional)
+
+- **Contributions and Interests:**
+  - Focuses on systematic problem-solving and bridging algorithms with business impact.
+  - Involved in smart mobility and traffic network innovations as highlighted in his presentations and contributions to S+M.ai.
+
+**Note:** This summary has been written to 'summary.txt'.
